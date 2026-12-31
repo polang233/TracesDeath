@@ -53,7 +53,7 @@
 
 QQ 群：**620224543** · [Issues 问题反馈](https://github.com/polang233/TracesDeath/issues)
 
-作者：**Polang**。项目使用 [Mozilla Public License 2.0](https://github.com/polang233/TracesDeath/blob/main/LICENSE) 开源，欢迎反馈问题和贡献代码。
+作者：**Polang**。欢迎反馈问题和贡献代码。
 
 觉得好用的话，欢迎点个 [⭐ Star](https://github.com/polang233/TracesDeath)！
 

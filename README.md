@@ -55,7 +55,7 @@
 
 在 `config.yml` 的 `corpse.type` 选择 `auto`、`mannequin`、`tombstone` 或 `chest_minecart`。`auto` 优先使用可用的玩家模型。选择墓碑并执行 `/td reload` 后，自动生成 `tombstone.yml`，同时导出组合资源包到 `plugins/TracesDeath/resource-packs/`。
 
-26.4 和 26.4.1 客户端请使用 2.1.6 随附的资源包（格式上限 104）。自行托管时请同步替换 ZIP 并更新 SHA-1。资源包适用于 1.20+ 客户端：将 ZIP 放入 `.minecraft/resourcepacks/`，在游戏设置中启用即可。玩家可自由选择是否安装。
+资源包适用于 1.20+ 客户端：将 ZIP 放入 `.minecraft/resourcepacks/`，在游戏设置中启用即可。玩家可自由选择是否安装。
 
 `config.yml` 中用 `language: zh_CN` 或 `en_US` 切换语言，`death.keep-percent` 设置经验保留百分比。领取按钮点击取回全部物品与经验，鼠标指向按钮按 Q 只取经验；取走最后一件物品的人也会获得剩余经验。
 

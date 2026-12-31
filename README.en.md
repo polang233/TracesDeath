@@ -55,7 +55,7 @@ Player corpses with skins and equipment, and stone tombstones with the player's 
 
 Choose `auto`, `mannequin`, `tombstone`, or `chest_minecart` under `corpse.type` in `config.yml`. `auto` uses a player model when available, otherwise a chest minecart. Selecting `tombstone` and running `/td reload` creates `tombstone.yml` and exports the bundled pack to `plugins/TracesDeath/resource-packs/`.
 
-For 26.4 and 26.4.1, use the pack included in 2.1.6 (maximum format 104). If you host it yourself, replace the ZIP and update its SHA-1. The optional pack requires a 1.20+ client. Place the ZIP in `.minecraft/resourcepacks/` and enable it in game.
+The optional pack requires a 1.20+ client. Place the ZIP in `.minecraft/resourcepacks/` and enable it in game.
 
 Set `language: en_US` in `config.yml` for English. Edit `languages/en_US.yml` to change messages, then run `/td reload`. Chinese (`zh_CN`) is the default.
 
