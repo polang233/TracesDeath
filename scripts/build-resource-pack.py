@@ -178,7 +178,7 @@ def verify():
 def main():
     version=next(line.split('=',1)[1].strip() for line in (ROOT/'gradle.properties').read_text(encoding='utf-8').splitlines() if line.startswith('version='))
     write_json(PACK/'pack.mcmeta',{'pack':{'description':f'作者：Polang | 版本：{version}\n墓碑专用材质与遗体界面装饰',
-        'pack_format':15,'supported_formats':{'min_inclusive':15,'max_inclusive':88},'min_format':15,'max_format':88}})
+        'pack_format':15,'supported_formats':{'min_inclusive':15,'max_inclusive':104},'min_format':15,'max_format':104}})
     build_model();build_panel();legacy_models();build_separator()
     shutil.copyfile(ROOT/'assets/logo-memorial-128.png', PACK/'pack.png')
     verify()
